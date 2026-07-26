@@ -3,129 +3,389 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Panchal Fabrication & Workshop</title>
-    
-    <!-- 🔹 नया स्टाइलिश फ़ॉन्ट लिंक (Orbitron + Outfit) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Outfit:wght@400;600;800;900&display=swap" rel="stylesheet">
-    
+    <title>Panchal Fabrication Work - फैब्रिकेशन एवं वुडन वर्क | Nadbai, Bharatpur</title>
+
+    <meta name="description" content="Panchal Fabrication Work (Vinod Kumar Panchal & Ajay Kumar) - Best Fabrication, Gate, Shed, SS Railing, Aluminium & Wooden Furniture Services in Nadbai, Bharatpur, Rajasthan.">
+    <meta name="keywords" content="Fabrication Work Nadbai, Shed Fabrication Bharatpur, Gate Design Rajasthan, Vinod Kumar Panchal Fabrication, SS Railing, Wooden Furniture">
+    <meta name="author" content="Vinod Kumar Panchal & Ajay Kumar">
+
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- 1. नेविगेशन बार -->
+    <!-- 1. नेविगेशन बार (भाषा स्विच के साथ) -->
     <nav class="navbar">
         <div class="logo-container">
             <span class="logo-icon">🛠️</span>
-            <!-- 🔹 स्टाइलिश लोगो टेक्स्ट -->
-            <div class="logo-text">PANCHAL <span class="highlight">FABRICATION</span></div>
+            <span class="logo-text">Panchal <span class="highlight">Fabrication</span></span>
         </div>
-        <a href="tel:9996310053" class="nav-btn">📞 Call Now</a>
+        <div style="display: flex; gap: 10px; align-items: center;">
+            <button onclick="toggleLanguage()" class="lang-btn" id="langBtn">🌐 English</button>
+            <a href="tel:+919996310053" class="nav-btn">📞 संपर्क करें</a>
+        </div>
     </nav>
 
-    <!-- 2. हेडर / हीरो सेक्शन -->
-    <header class="hero-section">
+    <!-- 2. हेडर सेक्शन -->
+    <section class="hero-section">
         <div class="hero-overlay">
-            <span class="badge">Professional Industrial Works</span>
-            <!-- 🔹 स्टाइलिश मुख्य हेडिंग (Hero Section) -->
-            <h1 class="brand-title">
+            <span class="badge" id="heroBadge">सर्वश्रेष्ठ फैब्रिकेशन सेवाएं</span>
+            <div class="brand-title">
                 <span class="brand-first">PANCHAL</span>
                 <span class="brand-second">FABRICATION</span>
-            </h1>
-            <p class="hero-subtitle">मज़बूत शेड, फैंसी गेट, और हर प्रकार के फैब्रिकेशन कार्य के विश्वसनीय विशेषज्ञ</p>
+            </div>
+            <p class="hero-subtitle" id="heroSubtitle">हम प्रदान करते हैं मजबूत, टिकाऊ और आधुनिक फैब्रिकेशन व वुडन वर्क।</p>
+            
+            <!-- कैटलॉग डाउनलोड लिंक -->
+            <a href="#" class="catalog-link" onclick="alert('कैटलॉग डाउनलोड शुरू हो रहा है...'); return false;">📄 डिजाइन कैटलॉग (PDF) डाउनलोड करें</a>
+
             <div class="cta-buttons">
-                <a href="https://wa.me/919996310053" target="_blank" class="btn-primary">Chat on WhatsApp</a>
-                <a href="tel:9996310053" class="btn-secondary">Contact: 9996310053</a>
+                <a href="https://wa.me/919996310053" class="btn-primary" target="_blank">💬 व्हाट्सएप पर बात करें</a>
+                <a href="tel:+919996310053" class="btn-secondary">📞 कॉल करें</a>
             </div>
         </div>
-    </header>
+    </section>
 
-    <!-- 3. मुख्य कंटेंट कंटेनर -->
-    <main class="container">
+    <!-- 3. मुख्य कंटेनर -->
+    <div class="container" id="services">
 
-        <!-- मालिक / विज़िटिंग कार्ड सेक्शन -->
-        <section class="card owner-card">
-            <div class="owner-image">
-                <img src="./owner.jpeg" alt="Panchal Fabrication Owner" onerror="this.src='./owner.jpg'">
+        <!-- गारंटी व भरोसा बैज (Trust Badges) -->
+        <div class="trust-badges">
+            <div class="badge-card">
+                <span class="badge-icon">🛡️</span>
+                <h4>3 साल की वारंटी</h4>
+                <p>मजबूत वेल्डिंग व स्ट्रक्चर</p>
             </div>
-            <div class="owner-details">
-                <span class="owner-badge">Workshop Owner</span>
-                <h2 class="stylish-owner-title">Panchal Fabrication & Workshop</h2>
-                <p>हम उच्च गुणवत्ता वाले टिन शेड, डिज़ाइनर गेट, सेफ्टी ग्रिल और सभी प्रकार के रिपेयरिंग का काम समय पर और मजबूती की गारंटी के साथ करते हैं।</p>
-                <a href="tel:9996310053" class="btn-owner-call">Call: 9996310053</a>
+            <div class="badge-card">
+                <span class="badge-icon">📐</span>
+                <h4>फ्री साइट विजिट</h4>
+                <p>नाप-जोख व सलाह मुफ्त</p>
             </div>
-        </section>
+        </div>
 
-        <!-- प्रीमियम सर्विसेज सेक्शन -->
-        <section class="card">
-            <h2 class="section-title">Our Premium Services</h2>
-            <div class="services-grid">
+        <!-- 👥 ऑनर और पार्टनर सेक्शन -->
+        <h2 class="section-title">Owners & Partners</h2>
+        <p class="section-subtitle">हमारी टीम जो आपके प्रोजेक्ट्स को बनाती है खास</p>
 
-                <!-- सर्विस 1 -->
-                <div class="service-box">
-                    <div class="image-wrapper">
-                        <img src="./shed.jpeg" alt="Tin Sheds" onerror="this.src='./shed.jpg'">
+        <div class="partners-container">
+            <!-- 1. मुख्य मालिक (Owner - Vinod Kumar Panchal) -->
+            <div class="card owner-card">
+                <div class="owner-image">
+                    <img src="./owner.jpeg" onerror="this.src='https://placehold.co/220x220/1e293b/f59e0b?text=Vinod+Kumar+Panchal'" alt="Vinod Kumar Panchal">
+                </div>
+                <div class="owner-details">
+                    <span class="owner-badge">Proprietor / Owner</span>
+                    <h2 class="stylish-owner-title">Vinod Kumar Panchal</h2>
+                    <p style="color: #f59e0b; font-weight: 600; margin-bottom: 5px;">📍 ग्राम: ऊँच (Unch)</p>
+                    <p><strong>Panchal Fabrication Work</strong> — फैब्रिकेशन, एल्युमिनियम और वुडन वर्क एक्सपर्ट।</p>
+                    <a href="tel:+919996310053" class="btn-owner-call">📞 कॉल करें: +91 99963 10053</a>
+                </div>
+            </div>
+
+            <!-- 2. पार्टनर (Partner - Ajay Kumar) -->
+            <div class="card owner-card">
+                <div class="owner-image">
+                    <img src="./partner.jpeg" onerror="this.src='https://placehold.co/220x220/1e293b/f59e0b?text=Ajay+Kumar'" alt="Ajay Kumar">
+                </div>
+                <div class="owner-details">
+                    <span class="owner-badge" style="background: #38bdf8; color: #0f172a;">Co-Owner / Partner</span>
+                    <h2 class="stylish-owner-title">Ajay Kumar</h2>
+                    <p style="color: #f59e0b; font-weight: 600; margin-bottom: 5px;">📍 ग्राम: लालपुर (Lalpur)</p>
+                    <p><strong>Panchal Fabrication Work</strong> — प्रोजेक्ट मैनेजमेंट एवं टेक्निकल एक्सपर्ट।</p>
+                    <a href="tel:+918302642828" class="btn-owner-call" style="background: #38bdf8;">📞 कॉल करें: +91 83026 42828</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- वर्क हाइलाइट्स काउंटर -->
+        <div class="stats-container">
+            <div class="stat-item">
+                <h3>15+</h3>
+                <p>वर्षों का अनुभव</p>
+            </div>
+            <div class="stat-item">
+                <h3>500+</h3>
+                <p>सफल प्रोजेक्ट्स</p>
+            </div>
+            <div class="stat-item">
+                <h3>100%</h3>
+                <p>मजबूत मटेरियल</p>
+            </div>
+            <div class="stat-item">
+                <h3>⭐ 5.0</h3>
+                <p>ग्राहक संतुष्टि</p>
+            </div>
+        </div>
+
+        <!-- 💰 बजट कैलकुलेटर (Est. Cost Calculator) -->
+        <div class="calculator-card">
+            <h2 class="section-title">🧮 अनुमानित बजट कैलकुलेटर</h2>
+            <p class="section-subtitle">अपनी आवश्यकता अनुसार मात्रा डालें और तुरंत अनुमानित खर्च जानें</p>
+            
+            <div class="calc-form">
+                <div class="calc-group">
+                    <label>काम का प्रकार चुनें:</label>
+                    <select id="calcType" onchange="calculateCost()">
+                        <option value="shed">शेड फैब्रिकेशन (₹400 / नग)</option>
+                        <option value="gate">मेन गेट / ग्रिल (₹80 / किग्रा)</option>
+                        <option value="steel">SS रेलिंग (₹380 - ₹550 / R.ft)</option>
+                        <option value="wood">वुडन वर्क (कस्टम एस्टिमेट)</option>
+                    </select>
+                </div>
+                <div class="calc-group">
+                    <label id="calcAreaLabel">मात्रा (नग / वजन किग्रा में):</label>
+                    <input type="number" id="calcArea" placeholder="उदा: 10" oninput="calculateCost()">
+                </div>
+                <div class="calc-result" id="calcResultBox">
+                    <p>अनुमानित लागत: <strong id="calcPrice">₹0</strong></p>
+                    <small>*अंतिम रेट साइट विजिट और मटेरियल गेज पर निर्भर करेगा।</small>
+                </div>
+                <button type="button" class="btn-primary" onclick="sendCalcToWA()" style="width: 100%; border: none; cursor: pointer; margin-top: 10px;">💬 यह एस्टिमेट व्हाट्सएप पर भेजें</button>
+            </div>
+        </div>
+
+        <!-- 11 प्रीमियम सेवाएं -->
+        <h2 class="section-title" style="margin-top: 40px;">Our 11 Premium Services</h2>
+        <p class="section-subtitle">Click on any service to view photos 👇</p>
+
+        <div class="services-grid">
+            <!-- सर्विस 1 -->
+            <div class="service-box" onclick="openGallery('shed')">
+                <div class="image-wrapper">
+                    <img src="./service1.jpeg" onerror="this.src='https://placehold.co/280x190/334155/f59e0b?text=Shed+Work'" alt="शेड फैब्रिकेशन">
+                    <span class="click-badge">📸 फ़ोटोज़ देखें</span>
+                </div>
+                <div class="service-info">
+                    <h3>1. इंडस्ट्रियल एवं डोमेस्टिक शेड</h3>
+                    <p>मजबूत और टिकाऊ शेड फैब्रिकेशन का काम सबसे सही दामों पर (₹400/नग)।</p>
+                    <span class="view-gallery-btn">गैलरी खोलें ➔</span>
+                </div>
+            </div>
+
+            <!-- सर्विस 2 -->
+            <div class="service-box" onclick="openGallery('gate')">
+                <div class="image-wrapper">
+                    <img src="./service2.jpeg" onerror="this.src='https://placehold.co/280x190/334155/f59e0b?text=Gate+Design'" alt="मेन गेट फैब्रिकेशन">
+                    <span class="click-badge">📸 फ़ोटोज़ देखें</span>
+                </div>
+                <div class="service-info">
+                    <h3>2. आधुनिक गेट और सेफ्टी ग्रिल</h3>
+                    <p>लेज़र कटिंग, स्लाइडिंग गेट्स और डिज़ाइनर सेफ्टी ग्रिल निर्माण (₹80/किग्रा)।</p>
+                    <span class="view-gallery-btn">गैलरी खोलें ➔</span>
+                </div>
+            </div>
+
+            <!-- सर्विस 3 -->
+            <div class="service-box" onclick="openGallery('steel')">
+                <div class="image-wrapper">
+                    <img src="./service3.jpeg" onerror="this.src='https://placehold.co/280x190/334155/f59e0b?text=Steel+Work'" alt="स्टेनलेस स्टील काम">
+                    <span class="click-badge">📸 फ़ोटोज़ देखें</span>
+                </div>
+                <div class="service-info">
+                    <h3>3. स्टेनलेस स्टील (SS) रेलिंग व वर्क</h3>
+                    <p>सीढ़ियों और बालकनी के लिए प्रीमियम क्वालिटी SS रेलिंग।</p>
+                    <span class="view-gallery-btn">गैलरी खोलें ➔</span>
+                </div>
+            </div>
+
+            <!-- सर्विस 4 (अपडेटेड) -->
+            <div class="service-box" onclick="openGallery('structure')">
+                <div class="image-wrapper">
+                    <img src="./service4.jpeg" onerror="this.src='https://placehold.co/280x190/334155/f59e0b?text=Domestic+Shed'" alt="घरेलू शेड">
+                    <span class="click-badge">📸 फ़ोटोज़ देखें</span>
+                </div>
+                <div class="service-info">
+                    <h3>4. घरेलू शेड एवं रूफिंग वर्क</h3>
+                    <p>घर की छत, आंगन और पार्किंग के लिए मजबूत घरेलू शेड निर्माण।</p>
+                    <span class="view-gallery-btn">गैलरी खोलें ➔</span>
+                </div>
+            </div>
+
+            <!-- सर्विस 5 -->
+            <div class="service-box" onclick="openGallery('shutter')">
+                <div class="image-wrapper">
+                    <img src="./service5.jpeg" onerror="this.src='https://placehold.co/280x190/334155/f59e0b?text=Shutter+Work'" alt="रोलिंग शटर काम">
+                    <span class="click-badge">📸 फ़ोटोज़ देखें</span>
+                </div>
+                <div class="service-info">
+                    <h3>5. रोलिंग शटर एवं चैनल गेट</h3>
+                    <p>दुकानों, शो-रूम और गोदामों के लिए ऑटोमैटिक व मैन्युअल रोलिंग शटर।</p>
+                    <span class="view-gallery-btn">गैलरी खोलें ➔</span>
+                </div>
+            </div>
+
+            <!-- सर्विस 6 -->
+            <div class="service-box" onclick="openGallery('stairs')">
+                <div class="image-wrapper">
+                    <img src="./service6.jpeg" onerror="this.src='https://placehold.co/280x190/334155/f59e0b?text=Stairs+Work'" alt="सीढ़ी फैब्रिकेशन">
+                    <span class="click-badge">📸 फ़ोटोज़ देखें</span>
+                </div>
+                <div class="service-info">
+                    <h3>6. स्पाइरल सीढ़ी एवं खिड़की ग्रिल</h3>
+                    <p>कम जगह में लगने वाली घुमावदार सीढ़ियाँ और आकर्षक खिड़की ग्रिल वर्क।</p>
+                    <span class="view-gallery-btn">गैलरी खोलें ➔</span>
+                </div>
+            </div>
+
+            <!-- सर्विस 7 -->
+            <div class="service-box" onclick="openGallery('pipe')">
+                <div class="image-wrapper">
+                    <img src="./service7.jpeg" onerror="this.src='https://placehold.co/280x190/334155/f59e0b?text=Pipe+Work'" alt="पाइप फैब्रिकेशन">
+                    <span class="click-badge">📸 फ़ोटोज़ देखें</span>
+                </div>
+                <div class="service-info">
+                    <h3>7. MS एवं GI पाइप फैब्रिकेशन</h3>
+                    <p>पाइप स्ट्रक्चर, बाउंड्री पोल और इंडस्ट्रियल फ्रेम वर्क।</p>
+                    <span class="view-gallery-btn">गैलरी खोलें ➔</span>
+                </div>
+            </div>
+
+            <!-- सर्विस 8 -->
+            <div class="service-box" onclick="openGallery('aluminium')">
+                <div class="image-wrapper">
+                    <img src="./service8.jpeg" onerror="this.src='https://placehold.co/280x190/334155/f59e0b?text=Aluminium+Work'" alt="ऐलुमिनियम एंड ग्लास वर्क">
+                    <span class="click-badge">📸 फ़ोटोज़ देखें</span>
+                </div>
+                <div class="service-info">
+                    <h3>8. एल्युमिनियम एवं ग्लास वर्क</h3>
+                    <p>ऑफिस पार्टिशन, एल्युमिनियम स्लाइडिंग खिड़कियां, डोर एवं टफन ग्लास वर्क।</p>
+                    <span class="view-gallery-btn">गैलरी खोलें ➔</span>
+                </div>
+            </div>
+
+            <!-- सर्विस 9 -->
+            <div class="service-box" onclick="openGallery('tin')">
+                <div class="image-wrapper">
+                    <img src="./service9.jpeg" onerror="this.src='https://placehold.co/280x190/334155/f59e0b?text=Polycarbonate+Shed'" alt="टिन शेड काम">
+                    <span class="click-badge">📸 फ़ोटोज़ देखें</span>
+                </div>
+                <div class="service-info">
+                    <h3>9. पॉलीकार्बोनेट व फाइबर शेड</h3>
+                    <p>कार पार्किंग, बालकनी और छत के लिए वॉटरप्रूफ पारदर्शी व कलर शेड।</p>
+                    <span class="view-gallery-btn">गैलरी खोलें ➔</span>
+                </div>
+            </div>
+
+            <!-- सर्विस 10 -->
+            <div class="service-box" onclick="openGallery('furniture')">
+                <div class="image-wrapper">
+                    <img src="./service10.jpeg" onerror="this.src='https://placehold.co/280x190/334155/f59e0b?text=Iron+Furniture'" alt="आयरन फर्नीचर">
+                    <span class="click-badge">📸 फ़ोटोज़ देखें</span>
+                </div>
+                <div class="service-info">
+                    <h3>10. कस्टमाइज्ड लोहे का फर्नीचर व रैक्स</h3>
+                    <p>दुकानों के लिए डिस्प्ले रैक्स, लोहे के बेड, टेबल और सेफ्टी फ्रेम।</p>
+                    <span class="view-gallery-btn">गैलरी खोलें ➔</span>
+                </div>
+            </div>
+
+            <!-- सर्विस 11 -->
+            <div class="service-box" onclick="openGallery('wood')">
+                <div class="image-wrapper">
+                    <img src="./service11.jpeg" onerror="this.src='https://placehold.co/280x190/334155/f59e0b?text=Wooden+Furniture'" alt="वुडन फर्नीचर">
+                    <span class="click-badge">📸 फ़ोटोज़ देखें</span>
+                </div>
+                <div class="service-info">
+                    <h3>11. लकड़ी एवं प्लाईवुड फर्नीचर</h3>
+                    <p>कस्टम वुडन डोर, बेड, अलमारी, मॉड्यूलर किचन एवं इंटीरियर लकड़ी का काम।</p>
+                    <span class="view-gallery-btn">गैलरी खोलें ➔</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 🔄 BEFORE / AFTER WORK TRANSFORMATION -->
+        <div class="before-after-section">
+            <h2 class="section-title">✨ Before & After Transformation</h2>
+            <p class="section-subtitle">पुराने और जर्जर ढांचे को नया और आधुनिक रूप देने की फिनिशिंग</p>
+
+            <div class="ba-grid">
+                <div class="ba-card">
+                    <div class="ba-box">
+                        <span class="ba-label before">Before</span>
+                        <img src="https://placehold.co/300x200/475569/ffffff?text=Old+Rusted+Gate" alt="Old Work">
                     </div>
-                    <div class="service-info">
-                        <h3>Industrial & Home Tin Sheds</h3>
-                        <p>फैब्रिकेटेड टिन शेड, गोदाम और घरेलू शेड का मजबूत और टिकाऊ निर्माण।</p>
+                    <div class="ba-box">
+                        <span class="ba-label after">After</span>
+                        <img src="./service2.jpeg" onerror="this.src='https://placehold.co/300x200/1e293b/f59e0b?text=New+Designer+Gate'" alt="New Work">
                     </div>
                 </div>
-
-                <!-- सर्विस 2 -->
-                <div class="service-box">
-                    <div class="image-wrapper">
-                        <img src="./gate.jpeg" alt="Designer Gates" onerror="this.src='./gate.jpg'">
-                    </div>
-                    <div class="service-info">
-                        <h3>Designer Main Gates</h3>
-                        <p>आधुनिक और क्लासिक डिज़ाइन में फैंसी और मजबूत मेन लोहे के गेट।</p>
-                    </div>
-                </div>
-
-                <!-- सर्विस 3 -->
-                <div class="service-box">
-                    <div class="image-wrapper">
-                        <img src="./grill.jpeg" alt="Safety Grills" onerror="this.src='./grill.jpg'">
-                    </div>
-                    <div class="service-info">
-                        <h3>Safety Grills & Railings</h3>
-                        <p>बालकनी, खिड़की और सीढ़ियों के लिए हैवी-ड्यूटी सेफ्टी ग्रिल व रेलिंग वर्क।</p>
-                    </div>
-                </div>
-
-                <!-- सर्विस 4 -->
-                <div class="service-box">
-                    <div class="image-wrapper">
-                        <img src="./repair.jpeg" alt="Repairing Works" onerror="this.src='./repair.jpg'">
-                    </div>
-                    <div class="service-info">
-                        <h3>Welding & Repairing Services</h3>
-                        <p>पुराने शेड, गेट और लोहे के ढांचे की तत्काल रिपेयरिंग और वेल्डिंग।</p>
-                    </div>
-                </div>
-
             </div>
-        </section>
+        </div>
 
-        <!-- विशेषताएं सेक्शन -->
-        <section class="card">
-            <h2 class="section-title">Why Choose Us</h2>
-            <div class="features-grid">
-                <div class="feature-item">✓ Best Quality Material</div>
-                <div class="feature-item">✓ Experienced Mechanics</div>
-                <div class="feature-item">✓ On-Time Delivery</div>
-                <div class="feature-item">✓ Affordable Prices</div>
+        <!-- QUICK INQUIRY FORM -->
+        <div class="inquiry-card">
+            <h2 style="color: #f59e0b; font-size: 1.4rem; text-align: center; margin-bottom: 8px;">📝 फ्री एस्टिमेट / इन्क्वायरी करें</h2>
+            <p style="color: #cbd5e1; text-align: center; font-size: 0.95rem; margin-bottom: 20px;">अपनी जरूरत नीचे भरें, हम आपसे सीधे व्हाट्सएप पर जुड़ेंगे!</p>
+            
+            <form onsubmit="sendToWhatsApp(event)" style="display: flex; flex-direction: column; gap: 12px; max-width: 500px; margin: 0 auto;">
+                <input type="text" id="custName" placeholder="आपका नाम (Your Name)" required class="form-input">
+                <input type="tel" id="custPhone" placeholder="मोबाइल नंबर (Phone Number)" required class="form-input">
+                <select id="custService" class="form-input">
+                    <option value="Shed / शेड वर्क">1. शेड वर्क (Shed Work)</option>
+                    <option value="Gate / सेफ्टी ग्रिल">2. गेट व सेफ्टी ग्रिल</option>
+                    <option value="Steel / SS Railing">3. स्टेनलेस स्टील (SS) वर्क</option>
+                    <option value="Domestic Shed / घरेलू शेड">4. घरेलू शेड एवं रूफिंग</option>
+                    <option value="Wooden / Furniture">5. लकड़ी व फर्नीचर काम</option>
+                    <option value="Other Fabrication">6. अन्य फैब्रिकेशन वर्क</option>
+                </select>
+                <textarea id="custMsg" placeholder="काम से जुड़ी कोई अन्य जानकारी लिख सकते हैं..." rows="3" class="form-input"></textarea>
+                <button type="submit" class="btn-wa-submit">💬 व्हाट्सएप पर भेजें</button>
+            </form>
+        </div>
+
+        <!-- CUSTOMER REVIEWS -->
+        <div style="margin: 40px 0;">
+            <h2 class="section-title">What Our Clients Say</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <p style="color: #f59e0b; margin-bottom: 5px;">⭐⭐⭐⭐⭐</p>
+                    <p style="color: #e2e8f0; font-size: 0.95rem; line-height: 1.5;">"विनोद जी ने हमारी वर्कशॉप का शेड का काम बहुत मजबूत और तय समय पर पूरा करके दिया। बहुत ही भरोसेमंद काम है।"</p>
+                    <h4 style="color: #cbd5e1; margin-top: 10px; font-size: 0.9rem;">— रामेश्वर शर्मा (भरतपुर)</h4>
+                </div>
+                <div class="review-card">
+                    <p style="color: #f59e0b; margin-bottom: 5px;">⭐⭐⭐⭐⭐</p>
+                    <p style="color: #e2e8f0; font-size: 0.95rem; line-height: 1.5;">"घर के लिए SS रेलिंग और मैन गेट की फिनिशिंग कमाल की है। रेट भी बाकी जगह से जायज हैं।"</p>
+                    <h4 style="color: #cbd5e1; margin-top: 10px; font-size: 0.9rem;">— विजेंद्र सिंह (नदबाई)</h4>
+                </div>
             </div>
-        </section>
+        </div>
 
-    </main>
+        <!-- FAQ SECTION -->
+        <div class="faq-section">
+            <h2 class="section-title" style="margin-bottom: 20px;">Frequently Asked Questions (FAQ)</h2>
+            
+            <details class="faq-box">
+                <summary style="color: #f59e0b; font-weight: bold;">क्या आप साइट पर आकर नाप-जोख (Measurement) करते हैं?</summary>
+                <p style="color: #cbd5e1; margin-top: 8px; font-size: 0.95rem;">जी बिल्कुल! हम आपकी लोकेशन पर आकर काम की पूरी नाप लेते हैं और एस्टिमेट बताते हैं।</p>
+            </details>
 
-    <!-- 4. फुटर -->
+            <details class="faq-box">
+                <summary style="color: #f59e0b; font-weight: bold;">क्या काम में इस्तेमाल होने वाला मटेरियल अच्छी क्वालिटी का होता है?</summary>
+                <p style="color: #cbd5e1; margin-top: 8px; font-size: 0.95rem;">हम केवल ब्रांडेड व हैवी गेज (Gauge) पाइप, स्टील और प्लाईवुड का उपयोग करते हैं जिससे काम लंबे समय तक चले।</p>
+            </details>
+        </div>
+
+    </div>
+
+    <!-- 🖼️ गैलरी पॉपअप मॉडल -->
+    <div id="galleryModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeGallery()">&times;</span>
+            <h3 id="modalTitle" class="modal-title">Service Gallery</h3>
+            <div id="modalGalleryGrid" class="modal-gallery-grid"></div>
+        </div>
+    </div>
+
+    <!-- FLOATING CALL & WHATSAPP BUTTONS -->
+    <div class="floating-btns">
+        <a href="https://wa.me/919996310053" target="_blank" class="float-btn wa">💬</a>
+        <a href="tel:+919996310053" class="float-btn call">📞</a>
+    </div>
+
+    <!-- फुटर -->
     <footer>
-        <p>© 2026 Panchal Fabrication & Workshop. All Rights Reserved. | Contact: 9996310053</p>
+        <p>&copy; 2026 Panchal Fabrication Work. All Rights Reserved.</p>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>
